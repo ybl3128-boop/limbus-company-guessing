@@ -319,7 +319,7 @@
     "skill3Sin": "분노",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Dawn_Office_Fixer_Sinclair",
-    "sourceRevision": 202343,
+    "sourceRevision": 204074,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Dawn_Office_Fixer_Sinclair_Profile.png"
   },
   {
@@ -341,7 +341,7 @@
     "skill3Sin": "분노",
     "skill3AttackType": "참격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Dawn_Office_Rep_Gregor",
-    "sourceRevision": 202337,
+    "sourceRevision": 204078,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Dawn_Office_Rep_Gregor_Profile.png"
   },
   {
@@ -701,7 +701,7 @@
     "skill3Sin": "분노",
     "skill3AttackType": "타격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Firefist_Office_Survivor_Gregor",
-    "sourceRevision": 202484,
+    "sourceRevision": 203898,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Firefist_Office_Survivor_Gregor_Profile.png"
   },
   {
@@ -804,7 +804,7 @@
     "skill3Sin": "나태",
     "skill3AttackType": "참격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3AAlteration_Shop_Rodion",
-    "sourceRevision": 201173,
+    "sourceRevision": 204784,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3AAlteration_Shop_Rodion_Profile.png"
   },
   {
@@ -850,6 +850,27 @@
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Noir_3F_Public_Address_Room_Hong_Lu_Profile.png"
   },
   {
+    "id": "wiki-44604",
+    "name": "Haute Couture::Le Noir B3F Drying Room Yi Sang",
+    "nameKo": "Haute Couture::Le Noir B3F Drying Room 이상",
+    "sinner": "이상",
+    "season": "시즌 8",
+    "seasonOrder": 8,
+    "affiliation": [
+      "Sisyphe",
+      "Le Noir"
+    ],
+    "affiliationPrimary": "Sisyphe",
+    "keywords": [
+      "진동"
+    ],
+    "skill3Sin": "나태",
+    "skill3AttackType": "타격",
+    "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3ALe_Noir_B3F_Drying_Room_Yi_Sang",
+    "sourceRevision": 204752,
+    "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Noir_B3F_Drying_Room_Yi_Sang_Profile.png"
+  },
+  {
     "id": "wiki-42218",
     "name": "Haute Couture::Le Noir Brand Manager Don Quixote",
     "nameKo": "Haute Couture::Le Noir Brand Manager 돈키호테",
@@ -868,7 +889,7 @@
     "skill3Sin": "나태",
     "skill3AttackType": "타격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3ALe_Noir_Brand_Manager_Don_Quixote",
-    "sourceRevision": 201035,
+    "sourceRevision": 204780,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Noir_Brand_Manager_Don_Quixote_Profile.png"
   },
   {
@@ -893,6 +914,28 @@
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Noir_Footwear_Hall_Ry%C5%8Dsh%C5%AB_Profile.png"
   },
   {
+    "id": "wiki-44603",
+    "name": "Haute Couture::Le Rouge B2F Skein Nest Gregor",
+    "nameKo": "Haute Couture::Le Rouge B2F Skein Nest 그레고르",
+    "sinner": "그레고르",
+    "season": "시즌 8",
+    "seasonOrder": 8,
+    "affiliation": [
+      "Sisyphe",
+      "Le Rouge"
+    ],
+    "affiliationPrimary": "Sisyphe",
+    "keywords": [
+      "출혈",
+      "충전"
+    ],
+    "skill3Sin": "색욕",
+    "skill3AttackType": "관통",
+    "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3ALe_Rouge_B2F_Skein_Nest_Gregor",
+    "sourceRevision": 204754,
+    "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Rouge_B2F_Skein_Nest_Gregor_Profile.png"
+  },
+  {
     "id": "wiki-43630",
     "name": "Haute Couture::Le Rouge King of Needleworks Heathcliff",
     "nameKo": "Haute Couture::Le Rouge King of Needleworks 히스클리프",
@@ -910,7 +953,7 @@
     "skill3Sin": "분노",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3ALe_Rouge_King_of_Needleworks_Heathcliff",
-    "sourceRevision": 202258,
+    "sourceRevision": 203940,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3ALe_Rouge_King_of_Needleworks_Heathcliff_Profile.png"
   },
   {
@@ -932,7 +975,7 @@
     "skill3Sin": "색욕",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Haute_Couture%3A%3AThe_Crimson_God_of_Le_Rouge_Sinclair",
-    "sourceRevision": 200715,
+    "sourceRevision": 204545,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Haute_Couture%3A%3AThe_Crimson_God_of_Le_Rouge_Sinclair_Profile.png"
   },
   {
@@ -2900,7 +2943,7 @@
     "skill3Sin": "나태",
     "skill3AttackType": "타격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Seven_Assoc._South_Section_6_Yi_Sang",
-    "sourceRevision": 200501,
+    "sourceRevision": 204062,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Seven_Assoc._South_Section_6_Yi_Sang_Profile.png"
   },
   {
@@ -3138,7 +3181,7 @@
     "skill3Sin": "질투",
     "skill3AttackType": "타격",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/The_House_of_Spiders%3A_The_Middle_Nursefather_Outis",
-    "sourceRevision": 200660,
+    "sourceRevision": 204256,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/The_House_of_Spiders%3A_The_Middle_Nursefather_Outis_Profile.png"
   },
   {
@@ -3988,7 +4031,7 @@
     "skill3Sin": "오만",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Wedge_Office_Fixer_Don_Quixote",
-    "sourceRevision": 203818,
+    "sourceRevision": 204549,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Wedge_Office_Fixer_Don_Quixote_Profile.png"
   },
   {
@@ -4010,7 +4053,7 @@
     "skill3Sin": "오만",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Wedge_Office_Fixer_Sinclair",
-    "sourceRevision": 203819,
+    "sourceRevision": 204260,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Wedge_Office_Fixer_Sinclair_Profile.png"
   },
   {
@@ -4032,7 +4075,7 @@
     "skill3Sin": "오만",
     "skill3AttackType": "관통",
     "sourceUrl": "https://limbuscompany.wiki.gg/wiki/Wedge_Office_Rep_Outis",
-    "sourceRevision": 203820,
+    "sourceRevision": 203914,
     "imageUrl": "https://limbuscompany.wiki.gg/wiki/Special:Redirect/file/Wedge_Office_Rep_Outis_Profile.png"
   },
   {
